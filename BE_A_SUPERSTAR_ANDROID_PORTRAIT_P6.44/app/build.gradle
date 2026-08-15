@@ -1,0 +1,23 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.beasuperstar.game"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.beasuperstar.game"
+        minSdk 24
+        targetSdk 35
+        versionCode 644
+        versionName "0.34.6.19-P6.44"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro"
+        }
+    }
+}
